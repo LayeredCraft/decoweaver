@@ -20,8 +20,8 @@ namespace LayeredCraft.DecoWeaver.Generated
 
     file static class DecoWeaverInterceptors
     {
+        // Intercepted: ServiceCollectionServiceExtensions.AddKeyedTransient<global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.Event>, global::DecoWeaver.Sample.MemoryRepository<global::DecoWeaver.Sample.Event>>(IServiceCollection, object?)
         [InterceptsLocation(version: 1, data: "fu9FYAsyQKsaGQQklfC9j6UAAABQcm9ncmFtLmNz")]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.AddKeyedTransient&lt;global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.Event>, global::DecoWeaver.Sample.MemoryRepository<global::DecoWeaver.Sample.Event>&gt;(IServiceCollection, object?)</summary>
         internal static IServiceCollection AddKeyedTransient_0<TService, TImplementation>(this IServiceCollection services, object? serviceKey)
             where TService : class
             where TImplementation : class, TService

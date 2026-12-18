@@ -1,8 +1,16 @@
 <Project>
+    <!-- DecoWeaver supports .NET 10 and newer consumers. The analyzer targets netstandard2.0 for Roslyn, so NuGet cannot
+         reject an older consuming framework; this explicit check is the enforcement point. -->
+    <Target Name="LayeredCraft_DecoWeaver_EnforceMinimumFramework" BeforeTargets="CoreCompile">
+        <Error Code="DECOW030"
+               Condition="'$(TargetFrameworkIdentifier)' == '.NETCoreApp' and $([MSBuild]::VersionLessThan('$(TargetFrameworkVersion.TrimStart('vV'))', '10.0'))"
+               Text="LayeredCraft.DecoWeaver requires .NET 10 or later, but this project targets '$(TargetFramework)'. Target net10.0 or newer, or stay on a DecoWeaver release that supports your framework." />
+    </Target>
+
     <Target Name="LayeredCraft_DecoWeaver_EnableInterceptors" BeforeTargets="CoreCompile">
         <!-- Optional friendly check: your generator already has a language gate,
              so leave errors commented unless you want a hard MSBuild failure.
-    
+
         <Error Condition="'$(LangVersion)' == 'default'"
                Text="LayeredCraft_DecoWeaver requires C# 11+ compiler. Set <LangVersion>latest</LangVersion> or a supported version." />
         -->

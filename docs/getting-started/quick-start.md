@@ -115,7 +115,7 @@ await userService.GetByIdAsync(123);
 
 To see the generated interceptor code:
 
-**Visual Studio**: Solution Explorer → Show All Files → obj/Debug/net8.0/generated/LayeredCraft.DecoWeaver.Generators/
+**Visual Studio**: Solution Explorer → Show All Files → obj/Debug/net10.0/generated/LayeredCraft.DecoWeaver.Generators/
 
 **Rider**: Solution Explorer → Generated Files node
 

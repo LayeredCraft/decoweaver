@@ -16,11 +16,10 @@ dotnet restore
 dotnet build
 
 # Run all tests (requires framework specification for MTP)
-dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net8.0
+dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net10.0
 
 # Run tests on specific framework
-dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net9.0
-dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net10.0
+dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net11.0
 
 # Build in release mode
 dotnet build -c Release
@@ -29,7 +28,7 @@ dotnet build -c Release
 dotnet clean
 ```
 
-**Note**: The test project uses Microsoft Testing Platform (MTP) and targets multiple frameworks (net8.0, net9.0, net10.0), so you must specify the `--framework` flag when running tests.
+**Note**: The test project uses Microsoft Testing Platform (MTP) and targets multiple frameworks (net10.0, net11.0), so you must specify the `--framework` flag when running tests.
 
 ## Project Structure
 
@@ -49,7 +48,7 @@ The solution contains four main projects:
    - Demonstrates closed generic registration with open generic decorators
    - References both Attributes and Generators projects
 
-4. **test/LayeredCraft.DecoWeaver.Generator.Tests** (net8.0)
+4. **test/LayeredCraft.DecoWeaver.Generator.Tests** (net10.0, net11.0)
    - XUnit v3 tests with snapshot verification infrastructure
    - Uses AutoFixture + NSubstitute for test data/mocking
    - Multi-framework BCL reference assemblies for accurate compilation testing
@@ -109,7 +108,7 @@ Tests live in `/test/Cases/{NNN}_{Description}/` directories:
 **GeneratorTestHelpers.cs**:
 - `RunFromCases()`: Core harness that creates compilation, adds references, runs generator
 - `RecompileWithGeneratedTrees()`: Re-parses generated code to validate correctness
-- Multi-framework BCL references (Net80/90/100) for accurate testing
+- Multi-framework BCL references (Net100/110) for accurate testing
 
 **Test Patterns**:
 - Use `[GeneratorAutoData]` attribute for parameterized tests
@@ -330,8 +329,8 @@ services.AddSingleton<IRepository<Customer>>(sp =>
 
 - .NET SDK with C# 11+ support
 - Consuming projects must set `<LangVersion>` to 11, latest, or preview
-- Keyed services feature requires .NET 8+ runtime
-- Test project requires .NET 8 SDK
+- Minimum supported consumer framework is .NET 10 (enforced by the `DECOW030` build error in the package `.targets`)
+- Test project requires the .NET 10 SDK or newer
 
 ## Naming Conventions
 

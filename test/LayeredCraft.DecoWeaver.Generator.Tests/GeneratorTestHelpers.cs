@@ -10,7 +10,7 @@ namespace LayeredCraft.DecoWeaver.Generator.Tests;
 
 /// <summary>
 /// Utilities to compile one or more source files in-memory and run your incremental generator.
-/// Uses <c>#if NET8_0/NET9_0/NET10_0</c> to select the correct BCL reference set.
+/// Uses <c>#if NET10_0/NET11_0</c> to select the correct BCL reference set.
 /// </summary>
 internal sealed class GeneratorTestHelpers
 {
@@ -124,15 +124,8 @@ internal sealed class GeneratorTestHelpers
     {
 #if NET11_0_OR_GREATER
         return Basic.Reference.Assemblies.Net110.References.All;
-#elif NET8_0
-        return Basic.Reference.Assemblies.Net80.References.All;
-#elif NET9_0
-        return Basic.Reference.Assemblies.Net90.References.All;
-#elif NET10_0
-        return Basic.Reference.Assemblies.Net100.References.All;
 #else
-        // Fallback so the file still compiles if a new TFM is added.
-        return Basic.Reference.Assemblies.Net90.References.All;
+        return Basic.Reference.Assemblies.Net100.References.All;
 #endif
     }
 

@@ -224,7 +224,7 @@ Not currently supported:
 !!! info "New in v1.0.3-beta"
     Keyed service support was added in version 1.0.3-beta.
 
-DecoWeaver supports keyed service registrations (introduced in .NET 8+), allowing you to register multiple implementations of the same interface under different keys while applying decorators independently:
+DecoWeaver supports keyed service registrations (supported on .NET 10+), allowing you to register multiple implementations of the same interface under different keys while applying decorators independently:
 
 ### Basic Keyed Service
 

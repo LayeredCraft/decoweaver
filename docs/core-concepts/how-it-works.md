@@ -76,7 +76,7 @@ The `[InterceptsLocation]` attribute tells the C# compiler to redirect your orig
 
 ## Keyed Services Strategy
 
-DecoWeaver uses .NET 8's keyed services feature to avoid circular dependencies:
+DecoWeaver uses the keyed services feature (.NET 8+, with .NET 10 as the minimum supported framework) to avoid circular dependencies:
 
 ```csharp
 // 1. Register undecorated implementation with a unique key

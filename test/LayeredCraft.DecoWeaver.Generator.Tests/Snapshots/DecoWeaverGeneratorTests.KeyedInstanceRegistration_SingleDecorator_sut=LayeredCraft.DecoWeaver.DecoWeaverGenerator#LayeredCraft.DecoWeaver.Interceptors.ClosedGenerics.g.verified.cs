@@ -20,8 +20,8 @@ namespace LayeredCraft.DecoWeaver.Generated
 
     file static class DecoWeaverInterceptors
     {
+        // Intercepted: ServiceCollectionServiceExtensions.AddKeyedSingleton<global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.Customer>>(IServiceCollection, object?, global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.Customer>)
         [InterceptsLocation(version: 1, data: "W/IS2NoNOxnW5QMq1/XlXd8AAABQcm9ncmFtLmNz")]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.AddKeyedSingleton&lt;global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.Customer>&gt;(IServiceCollection, object?, global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.Customer>)</summary>
         internal static IServiceCollection AddKeyedSingleton_0<TService>(this IServiceCollection services, object? serviceKey, TService implementationInstance)
             where TService : class
         {

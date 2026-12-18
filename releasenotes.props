@@ -13,7 +13,7 @@ This is the initial beta release of DecoWeaver, a .NET incremental source genera
 * **Closed generic support** - Works with specific instantiations like `IRepository<Customer>`
 * **Open generic decorators** - Decorator classes can be open generics (e.g., `CachingRepository<>`) that are closed at runtime
 * **Multiple decorators with ordering** - Stack multiple decorators with explicit order control via `Order` property
-* **Keyed services integration** - Uses .NET 8+ keyed services to prevent circular dependencies
+* **Keyed services integration** - Uses keyed services to prevent circular dependencies
 * **Incremental source generation** - Fast rebuilds with Roslyn's incremental generator infrastructure
 * **Type-safe interceptors** - Generated code uses C# 11+ interceptors to rewrite DI registrations at compile time
 

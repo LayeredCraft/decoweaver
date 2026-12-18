@@ -55,7 +55,7 @@ After installation, verify the generator is working:
 ### Visual Studio Code
 
 - Requires **C# Dev Kit** extension
-- Ensure you're targeting .NET 8+ with C# 11 in your project file
+- Ensure you're targeting .NET 10+ with C# 11 in your project file
 
 ## Project Configuration
 
@@ -64,7 +64,7 @@ Ensure your project targets C# 11 or later:
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <LangVersion>11</LangVersion> <!-- Or "latest" -->
   </PropertyGroup>
 </Project>

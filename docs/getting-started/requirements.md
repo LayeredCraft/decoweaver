@@ -4,19 +4,19 @@
 
 DecoWeaver requires:
 
-- **.NET SDK 8.0.400+** for C# 11 language support and interceptor features
+- **.NET SDK 10.0+** (the generator is built against Roslyn 5.x) for C# 11+ interceptor support
 - **C# 11** or later (set via `<LangVersion>11</LangVersion>` or `<LangVersion>latest</LangVersion>`)
 
 !!! warning "SDK Version Requirement"
-    You must use at least version 8.0.400 of the .NET SDK to use source-generated dependency injection with interceptors. This ships with Visual Studio 2022 version 17.11 or higher.
+    You must use the .NET 10 SDK or newer. Consumer projects that target a framework older than .NET 10 fail the build with `DECOW030`.
 
 ## Runtime
 
-- **.NET 8.0+** runtime (required for keyed services support)
-- **Microsoft.Extensions.DependencyInjection 8.0+**
+- **.NET 10.0+** (required)
+- **Microsoft.Extensions.DependencyInjection 10.0+**
 
-!!! info "Why .NET 8+?"
-    DecoWeaver uses .NET 8's keyed services feature to prevent circular dependencies when applying decorators. This is essential for the decorator pattern to work correctly with dependency injection.
+!!! info "Why .NET 10+?"
+    .NET 10 is the minimum supported framework. DecoWeaver uses the keyed services feature (introduced in .NET 8) to prevent circular dependencies when applying decorators. This is essential for the decorator pattern to work correctly with dependency injection.
 
 ## C# Language Features
 
@@ -43,7 +43,7 @@ DecoWeaver relies on these C# features:
 ### Visual Studio Code
 
 - **C# Dev Kit extension**
-- **OmniSharp** with .NET 8 SDK
+- **OmniSharp** with .NET 10 SDK
 - Some generated file viewing limitations
 
 ## Build Environment
@@ -56,12 +56,12 @@ DecoWeaver relies on these C# features:
 
 | Feature | Minimum Version |
 |---------|----------------|
-| .NET SDK | 8.0 |
-| Runtime | 8.0 |
+| .NET SDK | 10.0 |
+| Target framework | net10.0 |
 | C# Language | 11 |
 | Visual Studio | 2022 17.4+ |
 | Rider | 2022.3+ |
-| DI Library | Microsoft.Extensions.DependencyInjection 8.0+ |
+| DI Library | Microsoft.Extensions.DependencyInjection 10.0+ |
 
 ## Verification
 
@@ -70,7 +70,7 @@ Verify your environment meets requirements:
 ```bash
 # Check .NET SDK version
 dotnet --version
-# Should be 8.0.0 or higher
+# Should be 10.0.0 or higher
 
 # Check C# language version in your project
 cat MyProject.csproj | grep LangVersion
