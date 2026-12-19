@@ -20,8 +20,8 @@ namespace LayeredCraft.DecoWeaver.Generated
 
     file static class DecoWeaverInterceptors
     {
+        // Intercepted: ServiceCollectionServiceExtensions.AddTransient<global::DecoWeaver.Sample.IRepository<global::Item>, global::DecoWeaver.Sample.Repository<global::Item>>(IServiceCollection, Func<IServiceProvider, global::DecoWeaver.Sample.Repository<global::Item>>)
         [InterceptsLocation(version: 1, data: "dVFO2eTzmZeaGUNgquBAXOIAAABQcm9ncmFtLmNz")]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.AddTransient&lt;global::DecoWeaver.Sample.IRepository<global::Item>, global::DecoWeaver.Sample.Repository<global::Item>&gt;(IServiceCollection, Func&lt;IServiceProvider, global::DecoWeaver.Sample.Repository<global::Item>&gt;)</summary>
         internal static IServiceCollection AddTransient_0<TService, TImplementation>(this IServiceCollection services, Func<IServiceProvider, TImplementation> implementationFactory)
             where TService : class
             where TImplementation : class, TService

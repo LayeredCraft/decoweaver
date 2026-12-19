@@ -20,8 +20,8 @@ namespace LayeredCraft.DecoWeaver.Generated
     file static class DecoWeaverInterceptors
     {
 {{- for reg in registrations }}
+        // Intercepted: ServiceCollectionServiceExtensions.{{ reg.method_name }}<{{ reg.service_fqn }}{{- if reg.has_two_type_params }}, {{ reg.impl_fqn }}{{- end }}>(IServiceCollection{{- if reg.is_keyed }}, object?{{- end }}{{- if reg.has_factory }}, Func<IServiceProvider{{- if reg.is_keyed }}, object?{{- end }}, {{- if reg.has_two_type_params }} {{ reg.impl_fqn }}{{- else }} {{ reg.service_fqn }}{{- end }}>{{- end }}{{- if reg.has_instance }}, {{ reg.service_fqn }}{{- end }})
         [InterceptsLocation(version: 1, data: {{ reg.intercepts_data }})]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.{{ reg.method_name }}&lt;{{ reg.service_fqn }}{{- if reg.has_two_type_params }}, {{ reg.impl_fqn }}{{- end }}&gt;(IServiceCollection{{- if reg.is_keyed }}, object?{{- end }}{{- if reg.has_factory }}, Func&lt;IServiceProvider{{- if reg.is_keyed }}, object?{{- end }}, {{- if reg.has_two_type_params }} {{ reg.impl_fqn }}{{- else }} {{ reg.service_fqn }}{{- end }}&gt;{{- end }}{{- if reg.has_instance }}, {{ reg.service_fqn }}{{- end }})</summary>
         internal static IServiceCollection {{ reg.method_name }}_{{ reg.method_index }}<TService{{- if reg.has_two_type_params }}, TImplementation{{- end }}>(this IServiceCollection services{{- if reg.is_keyed }}, object? {{ reg.service_key_param }}{{- end }}{{- if reg.has_factory }}, Func<IServiceProvider{{- if reg.is_keyed }}, object?{{- end }}, {{- if reg.has_two_type_params }} TImplementation{{- else }}TService{{- end }}> {{ reg.factory_param }}{{- end }}{{- if reg.has_instance }}, TService {{ reg.instance_param }}{{- end }})
             where TService : class
 {{- if reg.has_two_type_params }}

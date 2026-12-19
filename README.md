@@ -90,7 +90,7 @@ Learn more in the [Core Concepts](https://layeredcraft.github.io/decoweaver/core
 ## Requirements
 
 - C# 11+ (for interceptors support)
-- .NET 8.0+ (for keyed services)
+- .NET 10.0+ (consumer projects targeting an older .NET fail the build with `DECOW030`)
 - .NET SDK 8.0.400+ (Visual Studio 2022 17.11+)
 
 See the [Requirements](https://layeredcraft.github.io/decoweaver/getting-started/requirements/) page for full details.

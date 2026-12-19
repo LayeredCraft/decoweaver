@@ -161,7 +161,7 @@ This prevents conflicts when generating interceptors in multiple files.
 
 1. Build your project
 2. Solution Explorer → Show All Files
-3. Navigate to `obj/Debug/net8.0/generated/DecoWeaver.Generators/`
+3. Navigate to `obj/Debug/net10.0/generated/DecoWeaver.Generators/`
 4. Open `DecoWeaver.Interceptors.g.cs`
 
 ### Rider
@@ -174,7 +174,7 @@ This prevents conflicts when generating interceptors in multiple files.
 ### Visual Studio Code
 
 1. Build your project
-2. Navigate to `obj/Debug/net8.0/generated/DecoWeaver.Generators/`
+2. Navigate to `obj/Debug/net10.0/generated/DecoWeaver.Generators/`
 3. Open `DecoWeaver.Interceptors.g.cs`
 
 ## Interceptor Requirements
@@ -285,7 +285,7 @@ If decorators aren't being applied:
 
 1. Check that generated files exist in `obj/Debug/generated/`
 2. Verify all decorator dependencies are registered
-3. Ensure keyed services are supported (.NET 8+)
+3. Ensure keyed services are supported (.NET 10+)
 4. Rebuild the solution to regenerate interceptors
 
 ### Viewing Interceptor Locations
@@ -354,7 +354,7 @@ Interceptors are currently experimental in C# 11:
 - Some IDEs may show warnings
 - Feature may be refined or stabilized in C# 12+
 
-DecoWeaver uses interceptors safely within their documented capabilities. The feature is stable enough for production use with .NET 8+.
+DecoWeaver uses interceptors safely within their documented capabilities. The feature is stable enough for production use with .NET 10+.
 
 ## Future of Interceptors
 

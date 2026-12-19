@@ -20,8 +20,8 @@ namespace LayeredCraft.DecoWeaver.Generated
 
     file static class DecoWeaverInterceptors
     {
+        // Intercepted: ServiceCollectionServiceExtensions.AddKeyedScoped<global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.User>, global::DecoWeaver.Sample.SqlRepository<global::DecoWeaver.Sample.User>>(IServiceCollection, object?)
         [InterceptsLocation(version: 1, data: "fAbqH9Sp6B/0qH0FYFTTab4AAABQcm9ncmFtLmNz")]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.AddKeyedScoped&lt;global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.User>, global::DecoWeaver.Sample.SqlRepository<global::DecoWeaver.Sample.User>&gt;(IServiceCollection, object?)</summary>
         internal static IServiceCollection AddKeyedScoped_0<TService, TImplementation>(this IServiceCollection services, object? serviceKey)
             where TService : class
             where TImplementation : class, TService
@@ -41,8 +41,8 @@ namespace LayeredCraft.DecoWeaver.Generated
             });
             return services;
         }
+        // Intercepted: ServiceCollectionServiceExtensions.AddKeyedScoped<global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.User>, global::DecoWeaver.Sample.CosmosRepository<global::DecoWeaver.Sample.User>>(IServiceCollection, object?)
         [InterceptsLocation(version: 1, data: "fAbqH9Sp6B/0qH0FYFTTaQYBAABQcm9ncmFtLmNz")]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.AddKeyedScoped&lt;global::DecoWeaver.Sample.IRepository<global::DecoWeaver.Sample.User>, global::DecoWeaver.Sample.CosmosRepository<global::DecoWeaver.Sample.User>&gt;(IServiceCollection, object?)</summary>
         internal static IServiceCollection AddKeyedScoped_1<TService, TImplementation>(this IServiceCollection services, object? serviceKey)
             where TService : class
             where TImplementation : class, TService

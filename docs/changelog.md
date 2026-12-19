@@ -7,8 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
-- No changes yet
+### Changed
+- **BREAKING: .NET 10 is now the minimum supported consumer framework.** .NET 8 and .NET 9 are no longer supported or tested. A consuming project that targets `.NETCoreApp` older than 10.0 now fails the build with `DECOW030`. The generator and attributes still target `netstandard2.0` for Roslyn compatibility.
+- The test project targets `net10.0` and `net11.0` only; CI no longer installs the .NET 8 and 9 SDKs.
+
+### Fixed
+- Generated interceptor source no longer emits an XML documentation comment after the `[InterceptsLocation]` attribute (`CS1587`) or one containing unescaped generic type names (`CS1570`). The descriptive line is now a plain comment placed before the attribute, so consumers that build with `GenerateDocumentationFile=true` and warnings as errors compile cleanly.
 
 ## [1.0.5-beta] - 2025-11-14
 

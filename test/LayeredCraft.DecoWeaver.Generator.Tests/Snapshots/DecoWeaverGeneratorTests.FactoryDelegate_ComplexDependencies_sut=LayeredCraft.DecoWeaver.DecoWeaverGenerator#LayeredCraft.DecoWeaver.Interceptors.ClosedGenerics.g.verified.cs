@@ -20,8 +20,8 @@ namespace LayeredCraft.DecoWeaver.Generated
 
     file static class DecoWeaverInterceptors
     {
+        // Intercepted: ServiceCollectionServiceExtensions.AddScoped<global::DecoWeaver.Sample.IRepository<global::Account>, global::DecoWeaver.Sample.Repository<global::Account>>(IServiceCollection, Func<IServiceProvider, global::DecoWeaver.Sample.Repository<global::Account>>)
         [InterceptsLocation(version: 1, data: "BUmebHxJMuMvWFskRebYwy8BAABQcm9ncmFtLmNz")]
-        /// <summary>Intercepted: ServiceCollectionServiceExtensions.AddScoped&lt;global::DecoWeaver.Sample.IRepository<global::Account>, global::DecoWeaver.Sample.Repository<global::Account>&gt;(IServiceCollection, Func&lt;IServiceProvider, global::DecoWeaver.Sample.Repository<global::Account>&gt;)</summary>
         internal static IServiceCollection AddScoped_0<TService, TImplementation>(this IServiceCollection services, Func<IServiceProvider, TImplementation> implementationFactory)
             where TService : class
             where TImplementation : class, TService

@@ -478,7 +478,7 @@ If you get circular dependency errors:
 
 - Ensure decorators don't depend on the service they're decorating
 - Check that DecoWeaver is using keyed services correctly
-- Verify .NET 8+ runtime for keyed services support
+- Verify .NET 10+ runtime for keyed services support
 
 ## Next Steps
 

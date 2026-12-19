@@ -166,7 +166,7 @@ var productRepo = provider.GetRequiredService<IRepository<Product>>();
 ## Requirements
 
 - **.NET SDK** with C# 11+ support (Visual Studio 2022 17.4+, Rider 2022.3+)
-- **.NET 8.0+** runtime (for keyed services support)
+- **.NET 10.0+** (keyed services; consumers below .NET 10 fail the build with `DECOW030`)
 - **Microsoft.Extensions.DependencyInjection** 8.0+
 
 ## Why DecoWeaver?

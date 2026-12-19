@@ -7,7 +7,7 @@
 
 This page will cover:
 
-- How DecoWeaver uses .NET 8.0+ keyed services to prevent circular dependencies
+- How DecoWeaver uses keyed services (.NET 10+ is the minimum supported framework) to prevent circular dependencies
 - The internal keying strategy for undecorated implementations
 - Why keyed services are necessary for decorator chains
 - Performance implications
@@ -22,7 +22,7 @@ This page will cover:
 
 ## Requirements
 
-DecoWeaver requires .NET 8.0+ runtime specifically because it leverages the keyed services feature introduced in that version for its internal implementation.
+DecoWeaver leverages the keyed services feature (introduced in .NET 8) for its internal implementation, and supports .NET 10 and newer.
 
 ## See Also
 

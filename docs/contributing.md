@@ -81,7 +81,7 @@ We welcome pull requests for:
 5. **Run tests**
 
    ```bash
-   dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net8.0
+   dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net10.0
    ```
 
    Note: The test project uses Microsoft Testing Platform (MTP) and targets multiple frameworks, so you must specify the framework.
@@ -182,7 +182,7 @@ public async Task Generator_AppliesDecorators_ForClassWithAttribute(
 1. **Ensure all tests pass**
 
    ```bash
-   dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net8.0
+   dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net10.0
    ```
 
 2. **Build successfully**
@@ -251,17 +251,14 @@ refactor: simplify decorator resolution logic
 
 ### Running Tests
 
-The test project uses Microsoft Testing Platform (MTP) and targets multiple frameworks (net8.0, net9.0, net10.0), so you must specify the framework when running tests:
+The test project uses Microsoft Testing Platform (MTP) and targets multiple frameworks (net10.0, net11.0), so you must specify the framework when running tests:
 
 ```bash
-# Run all tests (net8.0)
-dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net8.0
-
-# Run tests on net9.0
-dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net9.0
-
-# Run tests on net10.0
+# Run all tests (net10.0)
 dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net10.0
+
+# Run tests on net11.0
+dotnet run --project test/LayeredCraft.DecoWeaver.Generator.Tests/LayeredCraft.DecoWeaver.Generator.Tests.csproj --framework net11.0
 ```
 
 ### Adding Test Cases
